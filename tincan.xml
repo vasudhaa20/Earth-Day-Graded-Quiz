@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tincan xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://projecttincan.com/tincan.xsd">
+	<activities>
+		<activity id="urn:articulate:storyline:5fngoM49Biv" type="http://adlnet.gov/expapi/activities/course">
+			<name lang="und">Quiz</name>
+			<description lang="und">Knowledge Check </description>
+			<launch lang="und">index_lms.html</launch>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6aQLt6q3OiZ" type="http://adlnet.gov/expapi/activities/objective">
+			<name lang="und">Quiz</name>
+			<description lang="und">Quiz</description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/5ZXlLiDuIWf" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Quiz</name>
+			<description lang="und">Quiz</description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6AMrImlvzZt" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Enter your name</name>
+			<description lang="und">Enter your name</description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6ZAY99BjivR" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Start Quiz</name>
+			<description lang="und">Start Quiz</description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6AHKbFpapaN" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Q1. </name>
+			<description lang="und">Q1. </description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6AHKbFpapaN/6FfQLKfTzIu" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Drag and Drop</name>
+			<description lang="und">Drag and Drop</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6dV2xzZiSAV[.]choice_642l2P6quXF</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6dV2xzZiSAV</id>
+					<description lang="und">placeholder  - Rectangle</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_5qfn40lZNnv</id>
+					<description lang="und">Group 2</description>
+				</component>
+				<component>
+					<id>choice_6acpRqh3NWz</id>
+					<description lang="und">Group 4</description>
+				</component>
+				<component>
+					<id>choice_642l2P6quXF</id>
+					<description lang="und">GROUP - Group</description>
+				</component>
+				<component>
+					<id>choice_5VVEwAeQ7pv</id>
+					<description lang="und">Group 1</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6qqYt1tda3F" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Q2.</name>
+			<description lang="und">Q2.</description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6qqYt1tda3F/5dBZSxc97Xv" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Drag and Drop</name>
+			<description lang="und">Drag and Drop</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6XZW3LIQflt[.]choice_5ztQWS9ciCm</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6XZW3LIQflt</id>
+					<description lang="und">placeholder  1 - Rectangle 1</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6MpJLM5CGQe</id>
+					<description lang="und">GROUP 1 - Group 1</description>
+				</component>
+				<component>
+					<id>choice_631YHJdvOs9</id>
+					<description lang="und">Group 2</description>
+				</component>
+				<component>
+					<id>choice_5ztQWS9ciCm</id>
+					<description lang="und">Group 3</description>
+				</component>
+				<component>
+					<id>choice_692F3f3Cmd1</id>
+					<description lang="und">Group 1</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/5j3YAJDc9TT" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Q3. </name>
+			<description lang="und">Q3. </description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/5j3YAJDc9TT/65IIi452vaX" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Drag and Drop</name>
+			<description lang="und">Drag and Drop</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6936R7imkQQ[.]choice_5q3nC4RVpMD</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6936R7imkQQ</id>
+					<description lang="und">placeholder  1 - Rectangle 1</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6Yl4Pj1Ae9v</id>
+					<description lang="und">GROUP 1 - Group 1</description>
+				</component>
+				<component>
+					<id>choice_6Gf9zWUXvxG</id>
+					<description lang="und">Rectangle 3 - Reuse</description>
+				</component>
+				<component>
+					<id>choice_5YwUP3tkT4z</id>
+					<description lang="und">Group 3</description>
+				</component>
+				<component>
+					<id>choice_5q3nC4RVpMD</id>
+					<description lang="und">Group 1</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/60LZaIFJkcW" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Q4. </name>
+			<description lang="und">Q4. </description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/60LZaIFJkcW/6OmWP5FdTlD" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Drag and Drop</name>
+			<description lang="und">Drag and Drop</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6mUbPidlX8y[.]choice_6mN9SqsAklj</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6mUbPidlX8y</id>
+					<description lang="und">placeholder  1 - Rectangle 1</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6hqRk98d94u</id>
+					<description lang="und">GROUP 1 - Group 1</description>
+				</component>
+				<component>
+					<id>choice_5hlO7cAF6u3</id>
+					<description lang="und">Rectangle 3 - Acid rain</description>
+				</component>
+				<component>
+					<id>choice_6Dkj8vyzC6i</id>
+					<description lang="und">Group 3</description>
+				</component>
+				<component>
+					<id>choice_6mN9SqsAklj</id>
+					<description lang="und">Group 1</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/5z4H4WQWe9U" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Q5. </name>
+			<description lang="und">Q5. </description>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/5z4H4WQWe9U/5Z6LSAgAEvr" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Drag and Drop</name>
+			<description lang="und">Drag and Drop</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_5ridJB8AhWz[.]choice_6D4nUoC9QJp</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_5ridJB8AhWz</id>
+					<description lang="und">placeholder  1 - Rectangle 1</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6D4nUoC9QJp</id>
+					<description lang="und">GROUP 1 - Group 1</description>
+				</component>
+				<component>
+					<id>choice_6HhM0GuR7Hy</id>
+					<description lang="und">Rectangle 3 - Hydrogen</description>
+				</component>
+				<component>
+					<id>choice_6K5M4RTjrXZ</id>
+					<description lang="und">Group 3</description>
+				</component>
+				<component>
+					<id>choice_65dps8husUK</id>
+					<description lang="und">Group 1</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="urn:articulate:storyline:5fngoM49Biv/6oVL1m90o7a" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Quiz Results</name>
+			<description lang="und">Quiz Results</description>
+		</activity>
+	</activities>
+</tincan>
